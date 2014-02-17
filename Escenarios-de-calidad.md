@@ -1,4 +1,3 @@
-# Escenarios de calidad
 
 ## Definición
 
