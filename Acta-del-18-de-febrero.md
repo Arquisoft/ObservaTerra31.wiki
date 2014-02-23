@@ -1,11 +1,10 @@
 
-
 ## Puntos tratados
 
 * Especificación de requisitos iniciales.
-* Identificación de stakeholders.
-* Identificación de atributos de calidad.
-* Elaboración de una lista de escenarios de calidad.
+* Identificación de [stakeholders](https://github.com/Arquisoft/ObservaTerra31/wiki/Stakeholder).
+* Identificación de [atributos de calidad](https://github.com/Arquisoft/ObservaTerra31/wiki/Atributos-de-calidad).
+* Elaboración de una lista de [escenarios de calidad](https://github.com/Arquisoft/ObservaTerra31/wiki/Escenarios-de-calidad).
 
 ## Visión global del sistema
 
