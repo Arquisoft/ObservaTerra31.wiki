@@ -1,4 +1,3 @@
-
 ## Definición
 
 Un escenario de calidad es un **requisito** específico de un **atributo de calidad** que están compuestos por:
@@ -14,5 +13,7 @@ Un escenario de calidad es un **requisito** específico de un **atributo de cali
 
 | Número | Fuente de estímulo | Estímulo | Artefacto | Entorno | Respuesta | Medición de respuesta | Atributos |
 | :----: |:-----------------: | :------: | :-------: | :-----: | :-------: | :--------------------: | :------: |
-| 1 | Usuario no privilegiado | Consulta (petición web) | Buscador, base de datos pública | En ejecución | Información, de existir, sobre los palabras de búsqueda | Respuesta en menos de 10 segundos y resultados internacionalizados de valores agrupados. | Internacionalización, Rendimiento y Privacidad |
+| 1 | Usuario no privilegiado (registrado/anónimo)  | Consulta (petición web) | Buscador, base de datos pública | En ejecución | Información verificada, de existir, sobre los palabras de búsqueda | Respuesta en menos de 10 segundos y resultados internacionalizados de valores agrupados | Internacionalización, Rendimiento, Usabilidad y Seguridad |
 | 2 | Usuario privilegiado | Consulta (petición web) | Buscador, base de datos privada | En ejecución | Informes originales, de existir, sobre los palabras de búsqueda | Respuesta en menos de 10 segundos. | Rendimiento |
+| 3 | Usuario registrado | Transferencia de archivos (subida) | Base de datos privada | En ejecución | Visualización del progreso de subida y confirmación | Informes en menos de 3 minutos, contenido audiovisual en menos de 40 minutos | Rendimiento |
+| 4 | Desarrollador | Añadir nueva fuente | Sistema de recolección | En ejecución | No es necesaria la recompilación | Instantáneo | Modificabilidad |
