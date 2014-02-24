@@ -1,6 +1,6 @@
-
 ## Lista de actas
 
 | Fecha | Resumen |
 | :---: | :------:|
-| [18 de febrero](https://github.com/Arquisoft/ObservaTerra31/wiki/Acta-del-18-de-febrero) | Introducción y [escenarios de calidad](https://github.com/Arquisoft/ObservaTerra31/wiki/Escenarios-de-calidad) | 
+| [17 de febrero](https://github.com/Arquisoft/ObservaTerra31/wiki/Acta-del-17-de-febrero) | Introducción y [escenarios de calidad](https://github.com/Arquisoft/ObservaTerra31/wiki/Escenarios-de-calidad) | 
+| [24 de febrero](https://github.com/Arquisoft/ObservaTerra31/wiki/Acta-del-24-de-febrero) | Ampliación de [escenarios de calidad](https://github.com/Arquisoft/ObservaTerra31/wiki/Escenarios-de-calidad) | 
