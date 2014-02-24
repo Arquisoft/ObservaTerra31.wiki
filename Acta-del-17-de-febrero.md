@@ -1,4 +1,3 @@
-
 ## Puntos tratados
 
 * Especificación de requisitos iniciales.
