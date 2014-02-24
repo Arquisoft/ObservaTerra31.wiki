@@ -11,9 +11,27 @@ Un escenario de calidad es un **requisito** específico de un **atributo de cali
 
 ## Lista de escenarios
 
-| Número | Fuente de estímulo | Estímulo | Artefacto | Entorno | Respuesta | Medición de respuesta | Atributos |
-| :----: |:-----------------: | :------: | :-------: | :-----: | :-------: | :--------------------: | :------: |
-| 1 | Usuario no privilegiado (registrado/anónimo)  | Consulta (petición web) | Buscador, base de datos pública | En ejecución | Información verificada, de existir, sobre los palabras de búsqueda | Respuesta en menos de 10 segundos y resultados internacionalizados de valores agrupados | Internacionalización, Rendimiento, Usabilidad y Seguridad |
-| 2 | Usuario privilegiado | Consulta (petición web) | Buscador, base de datos privada | En ejecución | Informes originales, de existir, sobre los palabras de búsqueda | Respuesta en menos de 10 segundos. | Rendimiento |
-| 3 | Usuario registrado | Transferencia de archivos (subida) | Base de datos privada | En ejecución | Visualización del progreso de subida y confirmación | Informes en menos de 3 minutos, contenido audiovisual en menos de 40 minutos | Rendimiento |
-| 4 | Desarrollador | Añadir nueva fuente | Sistema de recolección | En ejecución | No es necesaria la recompilación | Instantáneo | Adaptabilidad |
+### Accesibilidad/Usabilidad
+
+| Fuente de estímulo | Estímulo | Artefacto | Entorno | Respuesta | Medición de respuesta |
+| :----: |:-----------------: | :------: | :-------: | :-----: | :-------: | :--------------------: | 
+| Usuario | Consulta (petición web) | Buscador, base de datos pública | En ejecución | Búsqueda de información en filtrada por idiomas | < 7s |
+| Usuario registrado | Elaborar comparativa | Base de datos pública | En ejecución | El sistema facilita la difusión del contenido generado (TweetButton, Like, +1)  | < 6s |
+| Usuario | Visualización de datos estadísticos | Base de datos pública | En ejecución | Gráficos expresivos (diagramas de _tartas_) | < 3s |
+
+### Adaptabilidad
+
+| Fuente de estímulo | Estímulo | Artefacto | Entorno | Respuesta | Medición de respuesta |
+| :----: |:-----------------: | :------: | :-------: | :-----: | :-------: | :--------------------: |
+| Desarrollador | Añadir nueva fuente | Sistema de recolección | En ejecución | No es necesaria la recompilación | Instantáneo |
+| Usuario registrado | Elaborar comparativa | Base de datos pública | En ejecución | El contenido generado se puede reutilizar (embedded) | < 8s |
+
+
+### Seguridad
+
+| Fuente de estímulo | Estímulo | Artefacto | Entorno | Respuesta | Medición de respuesta |
+| :----: |:-----------------: | :------: | :-------: | :-----: | :-------: | :--------------------: | 
+| Usuarios  | Consulta (petición web) | Buscador, base de datos pública | En ejecución | Información verificada, de existir, sobre los palabras de búsqueda. Ha de preservar la privacidad. | < 10s | 
+| Usuarios  | Intento de login | Base de datos y web | En ejecución | Entra en sesión si los credenciales son correctos, sino error. | < 10s | 
+| "No hay internet"  | Caída de la red | Administrador de sistemas | En ejecución | El programa detecta la desconexión e intenta reconectarse proactivamente | Inestimable | 
+| Sistema  | Generación de backup automática | Bases de datos | En ejecución | Realización de una copia de seguridad | < 6 min | 
