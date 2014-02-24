@@ -33,5 +33,5 @@ Un escenario de calidad es un **requisito** específico de un **atributo de cali
 | :----: |:-----------------: | :------: | :-------: | :-----: | :-------: | :--------------------: | 
 | Usuarios  | Consulta (petición web) | Buscador, base de datos pública | En ejecución | Información verificada, de existir, sobre los palabras de búsqueda. Ha de preservar la privacidad. | < 10s | 
 | Usuarios  | Intento de login | Base de datos y web | En ejecución | Entra en sesión si los credenciales son correctos, sino error. | < 10s | 
-| "No hay internet"  | Caída de la red | Administrador de sistemas | En ejecución | El programa detecta la desconexión e intenta reconectarse proactivamente | Inestimable | 
+| _"No hay internet"_  | Caída de la red | Administrador de sistemas | En ejecución | El programa detecta la desconexión e intenta reconectarse proactivamente | Inestimable | 
 | Sistema  | Generación de backup automática | Bases de datos | En ejecución | Realización de una copia de seguridad | < 6 min | 
