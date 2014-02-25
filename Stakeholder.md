@@ -8,12 +8,12 @@ El concepto de “interesado” es, pues, un concepto amplio y que depende de ca
  * Privilegiados
    * Personal administrativo de la ONG
     * Activista de la ONG
+    * Adquirientes del sistema
+      * ONG contratadora
  * No privilegiados
    * Periodistas
     * Médicos
      * Investigadores
-      * Adquirientes del sistema
-      * ONG contratadora
 * Desarrolladores del sistema
  * Equipo de front-end
  * Equipo de back-end
