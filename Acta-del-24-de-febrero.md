@@ -5,4 +5,4 @@
 
 ## Elaboración de comparativas 
 
-Partiendo de la idea de que el sistema puede almacenar multitud tipos de contenidos, los únicos que servirán para elaborar comparativas serán los numéricos.
+Partiendo de la idea de que el sistema puede almacenar multitud tipos de contenidos, los únicos que servirán para elaborar comparativas serán los numéricos. 
