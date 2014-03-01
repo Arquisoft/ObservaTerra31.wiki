@@ -4,7 +4,7 @@
  * Sergio
  * << Libre >>
 * **Capa de negocio:** Se encargará de hacer el recolector de datos y el procesador de datos.
- * << Libre >>
+ * Víctor
  * << Libre >>
 * **Capa de persistencia:** Se encargará de diseñar el esquema de las bases de datos, del acceso a los mismos (patrón DAO p.e) y del despliegue del sistema.
  * << Libre >>
