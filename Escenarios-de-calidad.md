@@ -35,4 +35,4 @@ Un escenario de calidad es un **requisito** específico de un **atributo de cali
 | Usuarios  | Intento de login | Base de datos y web | En ejecución | Entra en sesión si los credenciales son correctos, sino error. | < 10s | 
 | _"No hay internet"_  | Caída de la red | Administrador de sistemas | En ejecución | El programa detecta la desconexión e intenta reconectarse proactivamente | Inestimable | 
 | Sistema  | Generación de backup automática | Bases de datos | En ejecución | Realización de una copia de seguridad | < 6 min | 
-| Usuarios registrados  | Subida de archivos | Bases de datos | En ejecución | Verificación de que el archivo no es dañino y esta bien formado | < 4 min | 
+| Usuarios registrados  | Subida de archivos | Verificador | En ejecución | Verificación de que el archivo no es dañino y esta bien formado | < 4 min | 
