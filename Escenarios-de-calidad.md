@@ -36,3 +36,11 @@ Un escenario de calidad es un **requisito** específico de un **atributo de cali
 | _"No hay internet"_  | Caída de la red | Administrador de sistemas | En ejecución | El programa detecta la desconexión e intenta reconectarse proactivamente | Inestimable | 
 | Sistema  | Generación de backup automática | Bases de datos | En ejecución | Realización de una copia de seguridad | < 6 min | 
 | Usuarios registrados  | Subida de archivos | Verificador | En ejecución | Verificación de que el archivo no es dañino y esta bien formado | < 4 min | 
+
+
+### Disponibilidad
+
+| Fuente de estímulo | Estímulo | Artefacto | Entorno | Respuesta | Medición de respuesta |
+| :----: |:-----------------: | :------: | :-------: | :-----: | :-------: | :--------------------: | 
+|Usuario | Consulta | Servidor Web |Servidor web| Ejecución | Mostrar contenido. El servidor debe funcionar 24x7 |Instantaneo |
+|Caida servidor| Denegacion Servicio | Servidor web | Ejecución | Mensaje error e intento de restablecer el servicio | Inestimable |
