@@ -43,7 +43,7 @@ Un escenario de calidad es un **requisito** específico de un **atributo de cali
 | Usuario | Realizar consulta | Buscador | En ejecución | Documentos/archivos relevantes a la búsqueda | < 5 s|
 | Petición periódica | Recoger datos de una ONG | Recolector de datos  | En ejecución | Se añaden los documentos y archivos recolectados a la base de datos | < 10s por archivo |
 | Usuario registrado | Crear comparativa | Base de datos pública | En ejecución | Se genera la comparativa (reutilizable a través de su URL)  | < 5s |
-| Usuario | Inicio de sesión | Session manager | En ejecución | Se acepta o rechaza el intento de inicio  | < 5s |
+| Usuario | Inicio de sesión | Session manager | En ejecución | Se acepta o rechaza el intento de inicio de sesión  | < 5s |
 
 ### Disponibilidad
 
