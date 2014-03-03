@@ -20,4 +20,4 @@ El concepto de “interesado” es, pues, un concepto amplio y que depende de ca
  * Equipo de testing
 * Mantenedores del sistema
  * Administrador de sistemas
-*Responsables proyecto
+* Responsables proyecto
