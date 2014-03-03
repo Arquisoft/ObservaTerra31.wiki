@@ -51,3 +51,10 @@ Un escenario de calidad es un **requisito** específico de un **atributo de cali
 | :----: |:-----------------: | :------: | :-------: | :-----: | :-------: | :--------------------: | 
 |Usuario | Consulta | Servidor Web |Servidor web| Ejecución | Mostrar contenido. El servidor debe funcionar 24x7 |Instantaneo |
 |Caida servidor| Denegacion Servicio | Servidor web | Ejecución | Mensaje error e intento de restablecer el servicio | Inestimable |
+
+
+### Modificabilidad
+
+| Fuente de estímulo | Estímulo | Artefacto | Entorno | Respuesta | Medición de respuesta |
+| :----: |:-----------------: | :------: | :-------: | :-----: | :-------: | :--------------------: | 
+|Fuentes de datos| aparicion nuevas fuentes de datos| Servidor Web | Ejecución | Aparicion de nuevas fuentes de datos de las que recabar información sin necesidad de recompilar |Inestimable actualmente |
