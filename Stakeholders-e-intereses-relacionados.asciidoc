@@ -1,0 +1,5 @@
+* usuarios del sistema:privilegiados
+ * Subir datos al sistema
+ * Consultar datos 
+ * Generar informes 
+ 
