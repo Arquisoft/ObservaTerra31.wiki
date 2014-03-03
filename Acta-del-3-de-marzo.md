@@ -8,4 +8,4 @@
  * Andrea
 * **Capa de persistencia:** Se encargará de diseñar el esquema de las bases de datos, del acceso a los mismos (patrón DAO p.e) y del despliegue del sistema.
  * Gonzalo
- * << Libre >>
+ * Natalia
