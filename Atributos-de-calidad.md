@@ -25,3 +25,6 @@ El SEI considera que hay seis atributos principales de calidad en un sistema de 
 | AT008 | Facilidad para modificar las fuentes de datos  | Modificabilidad
 | AT009 | Escalabilidad del sistema, pues puede ser necesario añadir nuevos sistemas en el futuro  | Modificabilidad
 | AT010 | Facilidad para comprobar el funcionamiento correcto del sistema | Testabilidad
+| AT011 | Búsquedas de fuentes de información eficientes | Rendimiento
+| AT012 | Rapidez de recolección de documentos | Rendimiento
+| AT013 | Identificacíon de usuarios en el login eficiente | Rendimiento
