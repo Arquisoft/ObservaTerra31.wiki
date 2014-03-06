@@ -21,10 +21,11 @@ El SEI considera que hay seis atributos principales de calidad en un sistema de 
 | AT004 | Aplicación web internacionalizada | Accesibilidad
 | AT005 | Preservación de la privacidad de la identidad de los sujetos implicados | Seguridad
 | AT006 | Integridad de los datos | Seguridad
-| AT007 | Capacidad de procesamiento de multiples tipo de formato | Adaptabilidad
-| AT008 | Facilidad para modificar las fuentes de datos  | Modificabilidad
-| AT009 | Escalabilidad del sistema, pues puede ser necesario añadir nuevos sistemas en el futuro  | Modificabilidad
-| AT010 | Facilidad para comprobar el funcionamiento correcto del sistema | Testabilidad
-| AT011 | Búsquedas de fuentes de información eficientes | Rendimiento
-| AT012 | Rapidez de recolección de documentos | Rendimiento
+| AT007 | Autenticación usuarios | Seguridad
+| AT008 | Capacidad de procesamiento de multiples tipo de formato | Adaptabilidad
+| AT009 | Facilidad para modificar las fuentes de datos  | Modificabilidad
+| AT010 | Escalabilidad del sistema, pues puede ser necesario añadir nuevos sistemas en el futuro  | Modificabilidad
+| AT011 | Facilidad para comprobar el funcionamiento correcto del sistema | Testabilidad
+| AT012 | Búsquedas de fuentes de información eficientes | Rendimiento
+| AT013 | Rapidez de recolección de documentos | Rendimiento
 | AT013 | Identificacíon de usuarios en el login eficiente | Rendimiento
