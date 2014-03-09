@@ -2,7 +2,7 @@
 
 Son aspectos del sistema que no afectan directamente a la funcionalidad, sino que definen la calidad del sistema.
 
-El SEI considera que hay seis atributos principales de calidad en un sistema de software:
+El SEI considera que hay seis tipos proncipales de atributos de calidad en un sistema de software:
 
 * Disponibilidad.
 * Modificabilidad.
