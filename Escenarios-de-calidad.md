@@ -16,7 +16,7 @@ Un escenario de calidad es un **requisito** específico de un **atributo de cali
 | Fuente de estímulo | Estímulo | Artefacto | Entorno | Respuesta | Medición de respuesta |
 | :----: |:-----------------: | :------: | :-------: | :-----: | :-------: | :--------------------: | 
 | Usuario | Consulta (petición web) | Buscador, base de datos pública | En ejecución | Búsqueda de información en filtrada por idiomas | < 7s |
-| Usuario registrado | Difundir información | Base de datos pública | En ejecución | El sistema facilita la difusión del contenido generado (TweetButton, Like, +1)  | < 6s |
+| Usuario registrado | Elaborar comparativa | Base de datos pública | En ejecución | El sistema facilita la difusión del contenido generado (TweetButton, Like, +1)  | < 6s |
 | Usuario | Visualización de datos estadísticos | Base de datos pública | En ejecución | Gráficos expresivos (diagramas de _tartas_) | < 3s |
 
 ### Adaptabilidad
