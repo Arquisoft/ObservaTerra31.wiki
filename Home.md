@@ -5,3 +5,4 @@
 | [17 de febrero](https://github.com/Arquisoft/ObservaTerra31/wiki/Acta-del-17-de-febrero) | Introducción y [escenarios de calidad](https://github.com/Arquisoft/ObservaTerra31/wiki/Escenarios-de-calidad) | 
 | [24 de febrero](https://github.com/Arquisoft/ObservaTerra31/wiki/Acta-del-24-de-febrero) | Ampliación de [escenarios de calidad](https://github.com/Arquisoft/ObservaTerra31/wiki/Escenarios-de-calidad) |
 | [3 de marzo](https://github.com/Arquisoft/ObservaTerra31/wiki/Acta-del-3-de-marzo) | Grupos de trabajo | 
+| [10 de marzo](https://github.com/Arquisoft/ObservaTerra31/wiki/Acta-del-10-de-marzo) | Prácticas de desarrollo | 
