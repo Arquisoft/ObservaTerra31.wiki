@@ -1,6 +1,6 @@
 ## Puntos tratados
 
-* **Develop is comin'**: A partir de esta entrada, cada acta contendrá una nueva sección titulada _What you do this week???_ que recogerá las aportaciones individuales de cada equipo.
+* **Develop is comin'**: A partir de esta entrada, cada acta contendrá una nueva sección titulada _What have you done this week???_ que recogerá las aportaciones individuales de cada equipo.
 * Se acordaron las siguientes normas básicas:
  * **TDD/BDD**: Es un **requisito obligatorio** que toda pieza de código este probada mediante distintos frameworks como Maven/JUnit. Las pruebas deberán ser codificadas antes que el propio código, de manera, el commit inicial ha de ser una batería de pruebas.
  * **Documentar el código**: Se deberán documentar, al menos, los métodos de las interfaces que sean declaradas y cualquier trozo de código cuyo funcionamiento no sea evidente. De la misma manera, no hace falta documentar los constructores o métodos bien conocidos (equals, hashcode, toString,...).
