@@ -12,19 +12,19 @@ Un escenario de calidad es un **requisito** específico de un **atributo de cali
 ## Lista de escenarios
 
 | Nº| Fuente de estímulo | Estímulo | Artefacto | Entorno | Respuesta | Medición de la respuesta| Atributos|
-|:---: | :----: |:-----------------: | :------: | :-------: | :-----: | :-------: | :--------------------: | :----:|
-1 | Usuario| Consulta (petición web) | Buscador, base de datos pública | En ejecución |	Búsqueda de información filtrada por idiomas|	< 7s|	AT003
-2| Petición periódica |	Recoger datos de una ONG|	Recolector de datos|	En ejecución|	Se lanzan un thread por cada fuente de datos|	< 30 min|	AT013|
-3|	Usuario|	Visualización de datos estadísticos|	Base de datos pública|	En ejecución|	Gráficos expresivos|	< 7s|	AT003
-4|	Usuario|	Visualización datos|	Aplicación web|	En ejecución|	Idioma en función de la preferencia|	Automático|	AT004
-5|	Usuarios|	Consulta (petición web)|	Buscador, base de datos pública|	En ejecución|	Información verificada, de existir, sobre los palabras de búsqueda. Ha de preservar la privacidad.|	< 10s|	AT005 AT012
-6|	Usuarios registrados|	Subida de archivos|	Verificador|	En ejecución|	Verificación de que el archivo no es dañino y esta bien formado|	< 4 min|	AT006
-7|	Usuarios|	Intento de login|	Base de datos y web|	En ejecución|	Entra en sesión si los credenciales son correctos, sino error.|	< 10s|	AT007
-8|	Usuario registrado|	Elaborar comparativa|	Base de datos pública|	En ejecución|	El contenido generado se puede reutilizar (embedded)|	< 8s|	AT008
-9|	Sistema en desarrollo|	Desarrollo|	Presupuesto|	N/A|	El coste de desarrollo será estable y bajo.|	N/A|	AT002
-10|	Usuario|	Consulta|	Servidor web|	Ejecución|	Mostrar contenido. El servidor debe funcionar 24x7|	< 10s|	AT001
-11|	Usuario|	Inicio de sesión|	GestorUsuarios|	En ejecución|	Se acepta o rechaza el intento de inicio de sesión|	< 5s|	AT007
-12|	Desarrollador|	Edición del fichero src.properties|	Recolector|	Desarrollo|	El recolector de datos comenzará a recolectar datos de la nueva fuente|	< 30 min|	AT009
-13|	Administrador de Sistemas|	Edición del fichero src.properties|	Recolector|	En ejecución|	El recolector de datos comenzará a recolectar datos de la nueva fuente|	< 30 min|	AT009|
-14|	Administrador de Sistemas|	Añadir una nueva base de datos|	Sistema	|En ejecución|	El sistema continuará trabajando con normalidad|	N/A|	AT010|
-15|	Equipo de desarrollo|	Recoger datos de una ONG|	Recolector de datos|	Pruebas de aceptación	|El sistema ha de recolectar los datos de todas las fuentes en menos de 2h.|	< 2h|	AT011
+|:---: | :----: |:-----------------: | :------: | :-------: | :-----: | :-------: | :--------------------: | 
+| 1 | Usuario| Consulta (petición web) | Buscador, base de datos pública | En ejecución |	Búsqueda de información filtrada por idiomas|	< 7s|	AT003
+| 2| Petición periódica |	Recoger datos de una ONG|	Recolector de datos|	En ejecución|	Se lanzan un thread por cada fuente de datos|	< 30 min|	AT013|
+| 3|	Usuario|	Visualización de datos estadísticos|	Base de datos pública|	En ejecución|	Gráficos expresivos|	< 7s|	AT003
+| 4|	Usuario|	Visualización datos|	Aplicación web|	En ejecución|	Idioma en función de la preferencia|	Automático|	AT004
+| 5|	Usuarios|	Consulta (petición web)|	Buscador, base de datos pública|	En ejecución|	Información verificada, de existir, sobre los palabras de búsqueda. Ha de preservar la privacidad.|	< 10s|	AT005 AT012
+| 6|	Usuarios registrados|	Subida de archivos|	Verificador|	En ejecución|	Verificación de que el archivo no es dañino y esta bien formado|	< 4 min|	AT006
+|7|	Usuarios|	Intento de login|	Base de datos y web|	En ejecución|	Entra en sesión si los credenciales son correctos, sino error.|	< 10s|	AT007
+|8|	Usuario registrado|	Elaborar comparativa|	Base de datos pública|	En ejecución|	El contenido generado se puede reutilizar (embedded)|	< 8s|	AT008
+|9|	Sistema en desarrollo|	Desarrollo|	Presupuesto|	N/A|	El coste de desarrollo será estable y bajo.|	N/A|	AT002
+|10|	Usuario|	Consulta|	Servidor web|	Ejecución|	Mostrar contenido. El servidor debe funcionar 24x7|	< 10s|	AT001
+|11|	Usuario|	Inicio de sesión|	GestorUsuarios|	En ejecución|	Se acepta o rechaza el intento de inicio de sesión|	< 5s|	AT007
+|12|	Desarrollador|	Edición del fichero src.properties|	Recolector|	Desarrollo|	El recolector de datos comenzará a recolectar datos de la nueva fuente|	< 30 min|	AT009
+| 13|	Administrador de Sistemas|	Edición del fichero src.properties|	Recolector|	En ejecución|	El recolector de datos comenzará a recolectar datos de la nueva fuente|	< 30 min|	AT009|
+| 14|	Administrador de Sistemas|	Añadir una nueva base de datos|	Sistema	|En ejecución|	El sistema continuará trabajando con normalidad|	N/A|	AT010|
+|15|	Equipo de desarrollo|	Recoger datos de una ONG|	Recolector de datos|	Pruebas de aceptación	|El sistema ha de recolectar los datos de todas las fuentes en menos de 2h.|	< 2h|	AT011
